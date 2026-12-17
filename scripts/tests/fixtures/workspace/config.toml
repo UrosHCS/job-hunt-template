@@ -1,0 +1,60 @@
+# Test fixture: the preferences of a fictional candidate who lives in Zagreb, read by scripts/tests.
+# Regexes are Python `re` patterns in TOML literal strings ('...'), so backslashes stay as written.
+# They match case-insensitively unless a comment says otherwise. A new workspace starts from
+# templates/config.toml.
+
+# scan_ats.py filter rules: the one place to tune them. Gates come from strategy.md "Fast-screen order".
+[scan]
+# Title must match one of these.
+title_include = [
+    '\b(?:back[\s-]?end|full[\s-]?stack|software|platform|product|api|application|web|ai)\b.*\b(?:engineer|developer)\b',
+    '\b(?:engineer|developer)\b.*\b(?:back[\s-]?end|full[\s-]?stack|platform|product)\b',
+    '\b(?:senior|sr\.?|staff|principal|lead)(?: level)?\s+(?:engineer|developer)\b',
+    '\b(?:typescript|javascript|node\.?js)\b|(?<!compute )\bnode\b',
+    '\b(?:distributed systems engineer|founding engineer|member of technical staff)\b',
+    '\b(?:tech(?:nical)? lead|engineering (?:team )?lead|lead engineer)\b',
+]
+# Any match drops the title.
+title_exclude = [
+    # level: junior, intern, mid (no mid roles)
+    '\b(?:junior|jr|intern|internship|graduate|entry[\s-]level|trainee|apprentice|working student|werkstudent|mid)\b',
+    # not a hands-on engineering job
+    '\b(?:manager|director|head of|vp|recruiter|writer|designer|analyst|advocate|evangelist|relations|consultant|specialist)\b',
+    # these words also name product teams ("Backend Engineer, Customer Platform"), so require the role form
+    '\b(?:sales|solutions?|support|success|customer|marketing|field|design|forward[\s-]deployed)(?: ai)? (?:engineer(?:ing)?\b(?! platform)|architect)',
+    '\bfield (?:\w+ )?(?:engineer|lead)\b',
+]
+# Another primary language in the title, unless the title also names TS/JS/Node.
+title_other_language = '(?:\b(?:java|php|laravel|ruby|rails|scala|elixir|clojure|rust|kotlin|swift|salesforce|sap|wordpress)\b|\.net\b|\bc#|\bc\+\+)'
+title_ts_language = '\b(?:typescript|javascript|node(?:\.?js)?)\b'
+# Other specialities; dropped unless the title also says backend / full-stack / product engineer.
+title_other_speciality = '\b(?:front[\s-]?end|ios|android|mobile|data engineer|data scientist|machine learning|ml|research|researcher|reliability|sre|post[\s-]training|pre[\s-]training|reinforcement learning|devops|devsecops|security|qa|quality|test|sdet|embedded|firmware|hardware|network)\b'
+title_core = '\b(?:back[\s-]?end|full[\s-]?stack|product engineer)\b'
+# Where the candidate lives. A location or title naming it always passes, hybrid and office included;
+# anywhere else, hybrid or office drops the ad.
+location_home = '\b(?:croatia|zagreb)\b'
+# A location naming one of these is open to the home country.
+location_open = '\b(?:croatia|zagreb|europe|european|emea|eu|cet|cest|cee|balkans|worldwide|anywhere|global|globally)\b|\butc ?\+ ?0?[0-3]\b'
+location_closed = '\banywhere (?:in|within) (?:the )?(?:us|u\.s\.|usa|united states|canada|americas|latin america|india|australia|uk|united kingdom)\b'
+# Words that name no place. A location made only of these is "unspecified / plain remote" and passes.
+location_noise = '\b(?:remote|remotely|fully|first|distributed|friendly|flexible|work|working|from|home|wfh|based|multiple|any|locations?|hybrid|office|optional|position|role|job|tbd|unspecified|n/a|or|and|the|in|100%)'
+# A title can restrict or open the region on its own.
+title_region_open = '\b(?:croatia|zagreb|europe|emea|worldwide|anywhere)\b'
+title_region_closed = '\b(?:us only|u\.s\.|usa|united states|north america|americas|latam|latin america|apac|india|canada|pacific time|eastern time)\b|[(\[\-–,]\s*us\b'
+# Gate 5: drop an ad that names another language and never the TypeScript stack.
+# An ad naming no language is "Unknown" in strategy.md terms and passes to screening.
+# These two are case-sensitive except inside (?i:...), so "Go" and "TS" don't match "go" and "ts".
+stack = '(?i:typescript|javascript|node\.?js|next\.js|nestjs)|\bNode\b|\bReact\b|\bTS\b'
+stack_other = '(?i:\b(?:python|golang|java|ruby|rails|rust|scala|kotlin|elixir|php|swift)\b|c\+\+|\bc#|\.net\b)|\bGo\b'
+
+# check_set.py: an ad folder whose ad.toml `set` names a set with a `banned` list must not use any of these
+# patterns (case-insensitive) in its form values, i.e. everything except the Notes section.
+# Set A leaves out the side project that Set B names.
+[sets.A]
+banned = ['quillpad', 'co-?found', '\bfounder', '\bstartup', 'side[- ]project', 'mobile app']
+
+[pipeline]
+fresh_days = 7
+
+[followup]
+no_response_days = 21

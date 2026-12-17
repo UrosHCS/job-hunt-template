@@ -1,0 +1,99 @@
+# The candidate's preferences, read by the scripts in scripts/.
+# Copy this file to workspace/config.toml and edit the example values.
+# Regexes are Python `re` patterns in TOML literal strings ('...'), so backslashes stay as written.
+# They match case-insensitively unless a comment says otherwise.
+
+# scan_ats.py filter rules: the one place to tune them. The example values look for hands-on
+# senior backend / full-stack TypeScript roles that are remote in Europe or hybrid in Lisbon.
+[scan]
+# Title must match one of these.
+title_include = [
+    '\b(?:back[\s-]?end|full[\s-]?stack|software|platform|product|api|web)\b.*\b(?:engineer|developer)\b',
+    '\b(?:senior|sr\.?|staff|principal|lead)(?: level)?\s+(?:engineer|developer)\b',
+    '\b(?:typescript|javascript|node\.?js)\b',
+    '\b(?:tech(?:nical)? lead|lead engineer)\b',
+]
+# Any match drops the title.
+title_exclude = [
+    # level: junior, intern
+    '\b(?:junior|jr|intern|internship|graduate|entry[\s-]level|trainee)\b',
+    # not a hands-on engineering job
+    '\b(?:manager|director|head of|vp|recruiter|designer|analyst|consultant)\b',
+    # customer-facing engineering
+    '\b(?:sales|solutions?|support|forward[\s-]deployed) engineer',
+]
+# Optional language gate (this rule, title_ts_language, stack and stack_other). Leave all four out to
+# accept any language. Another primary language in the title, unless the title also names the candidate's language.
+title_other_language = '(?:\b(?:java|php|ruby|rails|scala|rust|kotlin|swift)\b|\.net\b|\bc#|\bc\+\+)'
+title_ts_language = '\b(?:typescript|javascript|node(?:\.?js)?)\b'
+# Other specialities; dropped unless the title also matches title_core.
+title_other_speciality = '\b(?:front[\s-]?end|ios|android|mobile|data engineer|machine learning|ml|sre|devops|security|qa|test|embedded)\b'
+title_core = '\b(?:back[\s-]?end|full[\s-]?stack|product engineer)\b'
+# Where the candidate lives. A location or title naming it always passes, hybrid and office included;
+# anywhere else, hybrid or office drops the ad.
+location_home = '\b(?:portugal|lisbon|lisboa)\b'
+# A location naming one of these is open to the home country.
+location_open = '\b(?:portugal|lisbon|europe|european|emea|eu|worldwide|anywhere|global)\b|\butc ?\+ ?0?[0-2]\b'
+location_closed = '\banywhere (?:in|within) (?:the )?(?:us|usa|united states|canada|americas|india|uk)\b'
+# Words that name no place. A location made only of these is "unspecified / plain remote" and passes.
+location_noise = '\b(?:remote|remotely|fully|distributed|flexible|work|from|home|based|any|locations?|hybrid|office|or|and|the|in|100%)'
+# A title can restrict or open the region on its own.
+title_region_open = '\b(?:portugal|lisbon|europe|emea|worldwide|anywhere)\b'
+title_region_closed = '\b(?:us only|usa|united states|north america|americas|latam|apac|india|canada)\b'
+# Drop an ad that names another language and never the candidate's stack. An ad naming no language
+# passes to screening. These two are case-sensitive except inside (?i:...), so "Go" doesn't match "go".
+stack = '(?i:typescript|javascript|node\.?js)|\bNode\b|\bReact\b'
+stack_other = '(?i:\b(?:python|golang|java|ruby|rust|scala|kotlin|php)\b|c\+\+|\bc#|\.net\b)|\bGo\b'
+
+# check_set.py: an ad folder whose ad.toml `set` names a set with a `banned` list must not use any of these
+# patterns (case-insensitive) in the text that goes into a form: form.md's Value column, the cover letter,
+# answers/, cv/ and attachments/. It skips description.md, notes.md, progress.md and cv/README.md.
+# Example: Set A leaves out a side project that Set B names.
+[sets.A]
+banned = ['side[- ]project', 'co-?found', '\bfounder']
+
+# to-apply.md and board.html mark an OPEN ad "fresh" when its posted_at is at most this many days old.
+[pipeline]
+fresh_days = 7
+
+# jobs.py check warns about an applied ad with no reply after this many days.
+[followup]
+no_response_days = 21
+
+# Hours between `scan_ats.py watch` runs; 0 turns the watch off. `scripts/setup.py --only watch` asks for
+# the hours and installs the schedule.
+[watch]
+hours = 0
+
+# mail_confirmations.py reads the Gmail app password from `store`: keychain (macOS login Keychain),
+# secret-tool (Linux libsecret) or env (variable JOB_HUNT_GMAIL_PASSWORD). The password never goes here.
+[mail]
+store = "keychain"
+user = ""
+
+# The model each agent role runs on. On T3 Code a skill passes an entry as a delegate_task target
+# (providerInstanceId = provider, model, options); on another host it names the model to that host's
+# own subagent tool. scripts/setup.py writes this table. cv_reviewer must differ from the model that
+# wrote the CV.
+[agents]
+hosts = ["claude-code"]
+
+[agents.form_filler]
+provider = "claudeAgent"
+model = "claude-sonnet-5-5"
+options = { effort = "medium" }
+
+[agents.cv_reviewer]
+provider = "claudeAgent"
+model = "claude-sonnet-5-5"
+options = { effort = "high" }
+
+[agents.discovery_workers]
+provider = "claudeAgent"
+model = "claude-sonnet-5-5"
+options = { effort = "medium" }
+
+[agents.outreach]
+provider = "claudeAgent"
+model = "claude-sonnet-5-5"
+options = { effort = "medium" }

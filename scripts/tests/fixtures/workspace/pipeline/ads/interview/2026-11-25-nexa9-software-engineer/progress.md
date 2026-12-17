@@ -1,0 +1,3 @@
+- Job file header before the move: Status: interview
+- 2026-11-25 · prepared
+- 2026-11-25 · submitted

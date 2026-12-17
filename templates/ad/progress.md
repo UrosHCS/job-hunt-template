@@ -1,0 +1,1 @@
+- YYYY-MM-DD · <from> → <to> · <note>

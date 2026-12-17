@@ -1,0 +1,5 @@
+.DS_Store
+.agents/settings.local.json
+__pycache__/
+workspace/pipeline/.jobs.lock
+workspace/pipeline/board.html

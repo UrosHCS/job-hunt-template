@@ -1,0 +1,43 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.eu.greenhouse.io/ferro30/jobs/4897241001",
+   "id": 4897241001,
+   "location": {
+    "name": "London, UK (Remote)"
+   },
+   "title": "Senior Developer Experience Writer",
+   "first_published": "2026-03-19T12:55:09-04:00",
+   "updated_at": "2026-10-22T11:50:41-04:00",
+   "company_name": "Ferro (UK)",
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Our everyday digital experiences are in the middle of a realtime rev"
+  },
+  {
+   "absolute_url": "https://job-boards.eu.greenhouse.io/ferro30/jobs/7064733454",
+   "id": 7064733454,
+   "location": {
+    "name": "London, UK (Remote)"
+   },
+   "title": "Senior Software Engineer, Backoffice Platform",
+   "first_published": "2026-10-23T10:50:06-04:00",
+   "updated_at": "2026-10-23T10:50:06-04:00",
+   "company_name": "Ferro (UK)",
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Our everyday digital experiences are in the middle of a realtime rev"
+  },
+  {
+   "absolute_url": "https://job-boards.eu.greenhouse.io/ferro30/jobs/5268582675",
+   "id": 5268582675,
+   "location": {
+    "name": "London, UK (Remote)"
+   },
+   "title": "Software Engineer, Pub/Sub",
+   "first_published": "2026-06-02T10:25:13-04:00",
+   "updated_at": "2026-10-22T11:50:41-04:00",
+   "company_name": "Ferro (UK)",
+   "content": "xtensive experience with a high-level server-side language (Node.js or Go preferred).&lt;/li&gt;\n&lt;li&gt;The ability to self-start, work through ambiguity, and make good decision"
+  }
+ ],
+ "meta": {
+  "total": 3
+ }
+}

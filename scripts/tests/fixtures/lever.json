@@ -1,0 +1,97 @@
+[
+ {
+  "id": "5eca795c-48dd-496a-be23-2181068a5450",
+  "text": "Analytics Engineer",
+  "categories": {
+   "commitment": "Full-time (remote)",
+   "location": "Remote-North & South America",
+   "team": "Engineering",
+   "allLocations": [
+    "Remote-North & South America"
+   ]
+  },
+  "createdAt": 1605753685375,
+  "country": "US",
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/metabase/5eca795c-48dd-496a-be23-2181068a5450",
+  "descriptionPlain": "Organize our datasets and do complex transforms using SQL & Python.\n- Dig into data, answer questions\n- Teach the others on your team to fish\n- Collaborate day to day with business",
+  "lists": [],
+  "additionalPlain": ""
+ },
+ {
+  "id": "ee8203b5-2cf7-4eae-afd6-3f9724761ad9",
+  "text": "CI Engineer",
+  "categories": {
+   "commitment": "Full-time (remote)",
+   "location": "Global Remote",
+   "team": "Engineering",
+   "allLocations": [
+    "Global Remote"
+   ]
+  },
+  "createdAt": 1776800480563,
+  "country": "US",
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/metabase/ee8203b5-2cf7-4eae-afd6-3f9724761ad9",
+  "descriptionPlain": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickl",
+  "lists": [],
+  "additionalPlain": ""
+ },
+ {
+  "id": "5bf3233d-a162-47b2-8d85-d3650b176c6e",
+  "text": "Engineering Manager",
+  "categories": {
+   "commitment": "Full-time (remote)",
+   "location": "Global Remote",
+   "team": "Engineering",
+   "allLocations": [
+    "Global Remote"
+   ]
+  },
+  "createdAt": 1623888101030,
+  "country": "US",
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/metabase/5bf3233d-a162-47b2-8d85-d3650b176c6e",
+  "descriptionPlain": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickl",
+  "lists": [],
+  "additionalPlain": ""
+ },
+ {
+  "id": "a0196239-ed3e-4bb0-9760-a52c2fcc0e21",
+  "text": "Security Engineer",
+  "categories": {
+   "commitment": "Full-time (remote)",
+   "location": "Global Remote",
+   "team": "Engineering",
+   "allLocations": [
+    "Global Remote"
+   ]
+  },
+  "createdAt": 1791996585262,
+  "country": "US",
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/metabase/a0196239-ed3e-4bb0-9760-a52c2fcc0e21",
+  "descriptionPlain": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickl",
+  "lists": [],
+  "additionalPlain": ""
+ },
+ {
+  "id": "1b702919-4d0b-4085-baec-8947f9b7e4ee",
+  "text": "Senior SRE/DevOps Engineer",
+  "categories": {
+   "commitment": "Full-time (remote)",
+   "location": "Global Remote",
+   "team": "Engineering",
+   "allLocations": [
+    "Global Remote"
+   ]
+  },
+  "createdAt": 1589224005614,
+  "country": "US",
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee",
+  "descriptionPlain": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickl",
+  "lists": [],
+  "additionalPlain": ""
+ }
+]

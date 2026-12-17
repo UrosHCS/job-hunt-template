@@ -1,0 +1,1 @@
+- 2026-12-09 · rejected (company) when the ad got its folder

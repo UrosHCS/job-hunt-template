@@ -1,0 +1,62 @@
+{
+ "name": "Hugging Face",
+ "jobs": [
+  {
+   "title": "Open-Source Machine Learning Engineer - EMEA Remote",
+   "shortcode": "81B46579FE",
+   "url": "https://apply.workable.com/j/81B46579FE",
+   "telecommuting": true,
+   "country": "France",
+   "city": "Paris",
+   "locations": [
+    {
+     "country": "France",
+     "countryCode": "FR",
+     "city": "Paris",
+     "region": "Île-de-France",
+     "hidden": false
+    }
+   ],
+   "published_on": "2026-05-29",
+   "description": "our application.</p><h3>What you'll need</h3><ul><li>Strong Python skills, with experience writing clean, well-tested, maintainable library code</li><li>Deep hands-on experience wi"
+  },
+  {
+   "title": "Open-Source Machine Learning Engineer - US Remote",
+   "shortcode": "19A136F8E2",
+   "url": "https://apply.workable.com/j/19A136F8E2",
+   "telecommuting": true,
+   "country": "United States",
+   "city": "New York",
+   "locations": [
+    {
+     "country": "United States",
+     "countryCode": "US",
+     "city": "New York",
+     "region": "New York",
+     "hidden": false
+    }
+   ],
+   "published_on": "2026-05-29",
+   "description": "our application.</p><h3>What you'll need</h3><ul><li>Strong Python skills, with experience writing clean, well-tested, maintainable library code</li><li>Deep hands-on experience wi"
+  },
+  {
+   "title": "Senior Open-Source Python Engineer, ML Developer Tools - EMEA Remote",
+   "shortcode": "DB4D7C0EC8",
+   "url": "https://apply.workable.com/j/DB4D7C0EC8",
+   "telecommuting": true,
+   "country": "France",
+   "city": "",
+   "locations": [
+    {
+     "country": "France",
+     "countryCode": "FR",
+     "city": "",
+     "region": null,
+     "hidden": true
+    }
+   ],
+   "published_on": "2026-09-21",
+   "description": "/a>, our library for real-time audio and video streaming in Python, and Gradio itself, used by more than 1 million developers each month. These tools have made machine learning acc"
+  }
+ ]
+}

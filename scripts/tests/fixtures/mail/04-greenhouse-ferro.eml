@@ -1,0 +1,31 @@
+Return-Path: <bounce@example.net>
+Delivered-To: candidate@example.com
+From: Ferro Recruiting <no-reply@us.greenhouse-mail.io>
+To: candidate@example.com
+Subject: Thank you for applying to Ferro
+Date: Wed, 10 Dec 2026 11:22:33 +0000
+Message-ID: <greenhouse.5268582675.ferro@greenhouse.io>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_b0und"
+
+--=_b0und
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi Alex,
+
+Thanks for applying to Ferro! Your application for the Software Engineer, Pub/Sub role has been received and we will review it right away.
+
+If your application seems like a good fit for the position we will contact you soon.
+
+Regards,
+Ferro
+
+** Please note: Do not reply to this email. This email is sent from an unattended mailbox.
+
+--=_b0und
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<p>Hi Alex,</p><p>Thanks for applying to Ferro! Your application for the Software Engineer, Pub/Sub role has been received and we will review it right away.</p><p>Regards,<br>Ferro</p>
+--=_b0und--

@@ -1,0 +1,77 @@
+{
+ "jobs": [
+  {
+   "id": "cde17f7c-4c70-435f-be38-ef5abe94ff22",
+   "title": "Security Engineer, Platform",
+   "location": "Americas",
+   "secondaryLocations": [],
+   "publishedAt": "2026-06-03T19:42:23.141+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/postwell/cde17f7c-4c70-435f-be38-ef5abe94ff22",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   },
+   "descriptionPlain": "Postwell is growing fast, and there are now over 4 million developers using it. As the Platform Squad, we are responsible "
+  },
+  {
+   "id": "8c290ac4-22b4-4072-86e0-b6f5a97213d6",
+   "title": "Security Engineer, Platform",
+   "location": "Europe",
+   "secondaryLocations": [],
+   "publishedAt": "2026-06-03T19:40:42.916+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/postwell/8c290ac4-22b4-4072-86e0-b6f5a97213d6",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   },
+   "descriptionPlain": "Postwell is growing fast, and there are now over 4 million developers using it. As the Platform Squad, we are responsible "
+  },
+  {
+   "id": "df2fe05d-87ca-4e87-a66d-50bb2c9c4859",
+   "title": "Backend Engineer",
+   "location": "Americas",
+   "secondaryLocations": [],
+   "publishedAt": "2026-09-18T15:02:14.912+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/postwell/df2fe05d-87ca-4e87-a66d-50bb2c9c4859",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   },
+   "descriptionPlain": "XCEPTIONAL FIT IF YOU ALSO...\n\n - Have deep experience with Node.js, TypeScript, Go, and Postgres\n\n - Have built and operated services on AWS, using serverless or container-based i"
+  },
+  {
+   "id": "9280beb1-9bc4-4419-21a0-926a73984e8e",
+   "title": "Backend Engineer",
+   "location": "Europe",
+   "secondaryLocations": [],
+   "publishedAt": "2026-09-18T15:02:39.701+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "jobUrl": "https://jobs.ashbyhq.com/postwell/9280beb1-9bc4-4419-21a0-926a73984e8e",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   },
+   "descriptionPlain": "XCEPTIONAL FIT IF YOU ALSO...\n\n - Have deep experience with Node.js, TypeScript, Go, and Postgres\n\n - Have built and operated services on AWS, using serverless or container-based i"
+  }
+ ],
+ "apiVersion": "1"
+}

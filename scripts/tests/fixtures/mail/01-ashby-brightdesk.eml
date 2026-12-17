@@ -1,0 +1,30 @@
+Return-Path: <bounce@example.net>
+Delivered-To: candidate@example.com
+From: Brightdesk Hiring Team <no-reply@ashbyhq.com>
+To: candidate@example.com
+Subject: Thanks for applying to Brightdesk!
+Date: Sat, 13 Dec 2026 12:04:11 +0000
+Message-ID: <0a1b2c3d-brightdesk@ashbyhq.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_b0und"
+
+--=_b0und
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi Alex,
+
+Thank you for applying to the Senior FullStack Engineer (Belgrade) role at Brightdesk.
+Our team will review your application and get back to you if your profile is a match.
+
+Best,
+The Brightdesk Talent Team
+
+Powered by Ashby
+
+--=_b0und
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body><p>Hi Alex,</p><p>Thank you for applying to the <b>Senior FullStack Engineer (Belgrade)</b> role at Brightdesk.</p><p>Our team will review your application and get back to you if your profile is a match.</p><p>Best,<br>The Brightdesk Talent Team</p><p style="color:#999">Powered by <a href="https://www.ashbyhq.com">Ashby</a></p></body></html>
+--=_b0und--
